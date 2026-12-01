@@ -1,7 +1,7 @@
 # Konzept – Sophia Schule (APP-Lernplattform)
 
 Interaktive Lern-App für das Fach **APP (Anatomie, Physiologie, Pathologie), 1. Ausbildungsjahr Augenoptik**.
-Ziel: Vorbereitung auf die Schulaufgabe am **9. Dezember 2026**.
+Ziel: Vorbereitung auf die Schulaufgabe am **8. Dezember 2026**.
 
 ## 1. Fachliche Grundlage
 

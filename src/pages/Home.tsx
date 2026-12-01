@@ -6,7 +6,7 @@ import { computeStats, pct } from '../lib/stats';
 import { loadSession, mixedSession, newOnlySession, saveSession } from '../lib/session';
 import { Ring } from '../components/ui';
 
-export const EXAM_DATE = new Date(2026, 11, 9); // 9. Dezember 2026
+export const EXAM_DATE = new Date(2026, 11, 8); // 8. Dezember 2026
 
 function daysUntil(d: Date) {
   const today = new Date();
