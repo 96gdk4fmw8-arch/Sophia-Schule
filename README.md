@@ -53,7 +53,7 @@ npm test         # Inhalts- und Bewertungstests
 npm run build    # Produktions-Build nach dist/
 ```
 
-Ein Push auf `main` baut die Seite und veröffentlicht sie automatisch über GitHub Actions auf GitHub Pages.
+Ein Push auf `main` testet und baut die Seite und veröffentlicht sie über GitHub Actions im Branch `gh-pages` (Quelle von GitHub Pages).
 
 Neue Aufgaben werden in `src/content/questions/*.ts` ergänzt, die zugehörige Lösung unter derselben ID in
 `src/content/solutions/*.ts`. Die Tests prüfen automatisch, ob Aufgabe und Lösung zusammenpassen.
