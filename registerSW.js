@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/Sophia-Schule/sw.js', { scope: '/Sophia-Schule/' })})}
